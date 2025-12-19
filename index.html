@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undangan Pernikahan Ahmad & Siti</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Zelvan & Clara</h1>
+      <p>Undangan Pernikahan</p>
+      <p>15 Januari 2026</p>
+    </header>
+
+    <nav>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">☰</label>
+      <div class="nav-menu">
+        <a href="#hero">Home</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#acara">Detail Acara</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#rsvp">RSVP</a>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h2>Selamat Datang di Undangan Kami</h2>
+        <p>Kami sangat bahagia dapat berbagi momen spesial ini dengan Anda.</p>
+        <a href="#acara" class="btn">Lihat Detail Acara</a>
+      </div>
+    </section>
+
+    <section id="tentang" class="container">
+      <h2>Tentang Kami</h2>
+      <p>
+        Kami bertemu di sebuah acara kampus dan sejak itu, cinta kami tumbuh
+        setiap hari. Sekarang, kami siap untuk memulai babak baru dalam hidup
+        kami bersama.
+      </p>
+      <div class="couple">
+        <div class="person">
+          <img
+            src="https://via.placeholder.com/200x250?text=Ahmad"
+            alt="Ahmad"
+          />
+          <h3>Zelvan</h3>
+          <p>Pengantin Pria</p>
+        </div>
+        <div class="person">
+          <img src="https://via.placeholder.com/200x250?text=Siti" alt="Siti" />
+          <h3>clara</h3>
+          <p>Pengantin Wanita</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="acara" class="container">
+      <h2>Detail Acara</h2>
+      <div class="event-details">
+        <div class="event">
+          <h3>Akad Nikah</h3>
+          <p><strong>Tanggal:</strong> 15 Januari 2026</p>
+          <p><strong>Waktu:</strong> 08:00 - 10:00 WIB</p>
+          <p><strong>Lokasi:</strong> Masjid Agung, Jakarta</p>
+        </div>
+        <div class="event">
+          <h3>Resepsi</h3>
+          <p><strong>Tanggal:</strong> 15 Januari 2026</p>
+          <p><strong>Waktu:</strong> 11:00 - 15:00 WIB</p>
+          <p><strong>Lokasi:</strong> Gedung Serbaguna, Jakarta</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="container">
+      <h2>Galeri</h2>
+      <div class="gallery">
+        <img
+          src="https://via.placeholder.com/300x200?text=Foto+1"
+          alt="Foto 1"
+        />
+        <img
+          src="https://via.placeholder.com/300x200?text=Foto+2"
+          alt="Foto 2"
+        />
+        <img
+          src="https://via.placeholder.com/300x200?text=Foto+3"
+          alt="Foto 3"
+        />
+        <img
+          src="https://via.placeholder.com/300x200?text=Foto+4"
+          alt="Foto 4"
+        />
+      </div>
+    </section>
+
+    <section id="rsvp" class="container">
+      <h2>Konfirmasi Kehadiran</h2>
+      <form id="rsvp-form">
+        <label for="name">Nama:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="guests">Jumlah Tamu:</label>
+        <input type="number" id="guests" name="guests" min="1" required />
+
+        <label for="message">Pesan:</label>
+        <textarea id="message" name="message"></textarea>
+
+        <button type="submit" class="btn">Kirim RSVP</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Ahmad & Siti | Dibuat dengan Cinta</p>
+      <p>Kontak: ahmad.siti@email.com | +62 812-3456-7890</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
